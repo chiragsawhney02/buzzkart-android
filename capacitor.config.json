@@ -1,0 +1,21 @@
+{
+  "appId": "in.buzzkartcenter.app",
+  "appName": "Buzz Kart Center",
+  "webDir": "www",
+  "server": {
+    "url": "https://buzzkartcenter.in",
+    "cleartext": false,
+    "allowNavigation": [
+      "buzzkartcenter.in",
+      "*.buzzkartcenter.in",
+      "*.myshopify.com",
+      "checkout.shopify.com",
+      "pay.shopify.com",
+      "shop.app"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#2563EB",
+    "allowMixedContent": false
+  }
+}
